@@ -26,9 +26,10 @@ nickname and a rough age in one go.
 ## 3. Copy the note and send it
 
 Press **Make my note** and the page builds a short, plain note from your answers.
-Copy it and send it back where you found Meta DAX, or to Jason on
-[LinkedIn](https://www.linkedin.com/in/jasonjeyanandan). That note is everything
-that gets sent — the page itself saves nothing and sends nothing on its own.
+Copy it and send it back where you found Meta DAX, or to us: the address
+is in [this guide on our site](https://daxfoundation.org/metadax/guide/no-ai/).
+That note is everything that gets sent -- the page itself saves nothing and
+sends nothing on its own.
 
 ## 4. A page comes back
 
